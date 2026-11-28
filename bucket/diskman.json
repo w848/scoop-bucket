@@ -1,14 +1,14 @@
 {
-    "version": "0.2.1",
+    "version": "0.3.0",
     "description": "See what takes the space on your drives, and free it: a terminal app with a Windows Update cleanup and a list of programs you don't use.",
     "homepage": "https://github.com/w848/diskman",
     "license": "MIT",
     "notes": "Run diskman as administrator to scan system folders, clean Windows Update files, and see which programs you use.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/w848/diskman/releases/download/v0.2.1/diskman-v0.2.1-windows-x64.zip",
-            "hash": "383f81df44e73d716f74cc72ac014b7670313027835a4857620a4e39248d094b",
-            "extract_dir": "diskman-v0.2.1-windows-x64"
+            "url": "https://github.com/w848/diskman/releases/download/v0.3.0/diskman-v0.3.0-windows-x64.zip",
+            "hash": "97556e0e5be3652fa87ea8f27791b40a139b79ad4e0789c82bfd3e780296f6c4",
+            "extract_dir": "diskman-v0.3.0-windows-x64"
         }
     },
     "bin": "diskman.exe",
